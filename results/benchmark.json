@@ -1,0 +1,56 @@
+{
+  "n_closes": 900,
+  "n_windows": 851,
+  "n_train": 595,
+  "n_val": 127,
+  "n_test": 129,
+  "window": 14,
+  "hidden_dim": 8,
+  "epochs": 25,
+  "seed": 42,
+  "train_loss_first": 1.0398017906567236,
+  "train_loss_last": 0.5099680300836571,
+  "scores": {
+    "validation": {
+      "bilstm": {
+        "mae": 0.029442814623071113,
+        "rmse": 0.0383027733827248,
+        "directional_accuracy": 0.5354330708661418,
+        "n": 127.0
+      },
+      "ridge": {
+        "mae": 0.027510151119119492,
+        "rmse": 0.03528072404710631,
+        "directional_accuracy": 0.5433070866141733,
+        "n": 127.0
+      },
+      "persistence": {
+        "mae": 0.025809519673901098,
+        "rmse": 0.03395055398011334,
+        "directional_accuracy": 0.0,
+        "n": 127.0
+      }
+    },
+    "test": {
+      "bilstm": {
+        "mae": 0.025806239062477105,
+        "rmse": 0.0323404465643307,
+        "directional_accuracy": 0.49612403100775193,
+        "n": 129.0
+      },
+      "ridge": {
+        "mae": 0.02237505180050205,
+        "rmse": 0.026156494068352288,
+        "directional_accuracy": 0.46511627906976744,
+        "n": 129.0
+      },
+      "persistence": {
+        "mae": 0.02143087209669779,
+        "rmse": 0.025294931966759866,
+        "directional_accuracy": 0.0,
+        "n": 129.0
+      }
+    }
+  },
+  "data": "synthetic (regime GBM, not market data)"
+}
