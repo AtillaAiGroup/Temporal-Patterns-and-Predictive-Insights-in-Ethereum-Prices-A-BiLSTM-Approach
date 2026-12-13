@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eth-bilstm"
+version = "1.0.0"
+description = "Temporal patterns in Ethereum prices: a from-scratch, gradient-checked BiLSTM next-return forecasting study (research/education, not financial advice)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI" }]
+keywords = ["bilstm", "lstm", "time-series", "ethereum", "forecasting", "deep-learning"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+eth-bilstm = "eth_bilstm.cli:main"
+
+[project.urls]
+Homepage = "https://atillai.ir"
+Repository = "https://github.com/AtillaAiGroup/Temporal-Patterns-and-Predictive-Insights-in-Ethereum-Prices-A-BiLSTM-Approach"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
