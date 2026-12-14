@@ -16,6 +16,10 @@ result that most price-prediction repos leave out.**
 > and on that series the model does **not** beat predicting "no change".
 > Read the results table before believing any headline, including ours.
 
+![Measured results — persistence beats ridge and BiLSTM on synthetic data](docs/assets/results.svg)
+
+![BiLSTM architecture — bidirectional over the observed 14-day window only](docs/assets/architecture.svg)
+
 ## Why this repo exists
 
 Sequence models are routinely applied to crypto prices with shuffled
